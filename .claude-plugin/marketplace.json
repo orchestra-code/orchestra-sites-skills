@@ -1,0 +1,17 @@
+{
+	"name": "orchestra-sites-skills",
+	"owner": {
+		"name": "Orchestra",
+		"url": "https://www.orchestra-site.com"
+	},
+	"metadata": {
+		"description": "Claude skills and an MCP connector for Orchestra Sites — hosted brand books and press kits. Fetch brand data, design on-brand, and run press workflows from your assistant."
+	},
+	"plugins": [
+		{
+			"name": "orchestra-sites",
+			"source": "./",
+			"description": "Brand data Q&A, on-brand design, and press-kit workflows for Orchestra Sites brands. Bundles the Orchestra Sites MCP connector."
+		}
+	]
+}

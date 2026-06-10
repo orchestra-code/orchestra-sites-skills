@@ -1,0 +1,12 @@
+{
+	"name": "orchestra-sites",
+	"description": "Chat with your Orchestra Sites brand data — colors, typography, logos, voice guidelines, press kits, and teams — and apply any brand as a design system when creating visuals, copy, or websites.",
+	"version": "0.1.0",
+	"author": {
+		"name": "Orchestra",
+		"url": "https://www.orchestra-site.com"
+	},
+	"homepage": "https://www.orchestra-site.com",
+	"repository": "https://github.com/orchestra-code/orchestra-sites-skills",
+	"license": "MIT"
+}
