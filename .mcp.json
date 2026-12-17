@@ -2,7 +2,7 @@
 	"mcpServers": {
 		"orchestra-sites": {
 			"type": "http",
-			"url": "${ORCHESTRA_MCP_URL:-https://app.orchestra-site.com/api/mcp}"
+			"url": "https://app.orchestra-site.com/api/mcp"
 		}
 	}
 }

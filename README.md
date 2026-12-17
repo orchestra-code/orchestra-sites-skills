@@ -92,20 +92,22 @@ imports into **Figma** via any DTCG tokens plugin (e.g. Tokens Studio).
 
 ## Local development & testing
 
-Test the plugin without publishing it. The MCP `url` is environment-overridable
-(`${ORCHESTRA_MCP_URL:-https://app.orchestra-site.com/api/mcp}`).
+Test the plugin without publishing it. The connector URL in `.mcp.json` has to stay
+a plain `https://` address: Claude on the web and the desktop app don't expand
+environment variables there. To test against a dev server, add it as its own connector.
 
 ```bash
-# Point at a dev MCP endpoint (kept out of the repo). For OAuth flows use a
+# Optional: add a dev MCP endpoint (kept out of the repo). For OAuth flows use a
 # publicly reachable HTTPS URL (e.g. an ngrok tunnel); plain local works too:
-export ORCHESTRA_MCP_URL=http://localhost:3000/api/mcp
+claude mcp add --transport http orchestra-sites-dev http://localhost:3000/api/mcp
 
 # Fastest loop — load the plugin from this directory (no install/marketplace).
 # Edit files, then run /reload-plugins inside Claude Code to pick up changes.
 claude --plugin-dir .
 
 # Inside Claude Code:
-#   /mcp                          → connect (completes the OAuth sign-in once)
+#   /mcp                          → connect (completes the OAuth sign-in once); when using
+#                                   orchestra-sites-dev, disable the plugin's own connector here
 #   /orchestra-sites:orchestra-brand
 ```
 
@@ -117,7 +119,7 @@ To exercise the full marketplace + install flow against a local checkout:
 /plugin install orchestra-sites@orchestra-sites-skills
 ```
 
-See `.env.example` for the variables. Never commit a real dev URL.
+Never commit a real dev URL.
 
 ## Releasing
 
