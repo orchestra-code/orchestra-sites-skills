@@ -1,7 +1,7 @@
 {
 	"name": "orchestra-sites",
 	"description": "Chat with your Orchestra Sites brand data — colors, typography, logos, voice guidelines, press kits, and teams — and apply any brand as a design system when creating visuals, copy, or websites.",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"author": {
 		"name": "Orchestra",
 		"url": "https://www.orchestra-site.com"
